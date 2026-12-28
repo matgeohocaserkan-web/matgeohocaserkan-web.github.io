@@ -63,3 +63,13 @@ Kategori: Yardımcı program/üretkenlik-eğitim; şiddet, kumar, kullanıcı et
 
 ## Hedef kitle
 18 yaş ve üzeri (öğretmenler). "Çocuklara yönelik" seçme — bu Aileler politikası yükümlülükleri getirir.
+
+## Mağaza görselleri (`magaza-gorselleri/` klasörü)
+| Dosya | Play Console'daki yeri |
+|---|---|
+| `uygulama-simgesi-512.png` | Uygulama simgesi (512×512) |
+| `one-cikan-gorsel-1024x500.jpg` | Öne çıkan grafik (1024×500) |
+| `telefon-1…7-*.png` | Telefon ekran görüntüleri (1080×1920, sırayla yükle) |
+| `tablet-1…4-*.png` | 7 inç ve 10 inç tablet ekran görüntüleri (1920×1080) |
+
+Ekranlardaki öğrenciler ve öğretmen adı (Elif Kaya) uygulamanın örnek verileridir; gerçek öğrenci bilgisi içermez.
