@@ -1,5 +1,5 @@
 /* Dinç Adımlar Ajandası – çevrimdışı önbellek. Yeni sürüm yayınlarken SURUM değerini artırın. */
-const SURUM = 'dap-dc3999b684';
+const SURUM = 'dap-10b2424e0b';
 const DOSYALAR = [
   './', 'index.html', 'manifest.webmanifest', 'marka.js', 'pro.js', 'gizlilik.html',
   'lib/html2canvas.min.js', 'lib/jspdf.umd.min.js', 'lib/pdf.min.js', 'lib/pdf.worker.min.js',
